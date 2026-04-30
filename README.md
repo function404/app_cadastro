@@ -35,7 +35,7 @@ Para enriquecer a aplicação, foram desenvolvidos todos os requisitos bônus:
 ## 🚀 Como executar o projeto
 1. Clone este repositório:
 ```bash
-git clone [https://github.com/function404/app_cadastro](https://github.com/function404/app_cadastro)
+git clone git@github.com:function404/app_cadastro.git
 ```
 2. Acesse a pasta do projeto:
 ```bash
